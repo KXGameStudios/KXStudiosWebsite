@@ -1,1 +1,4 @@
-google.com, pub-3584112929611379, DIRECT, f08c47fec0942fa0
+---
+layout: null
+---
+{% include app-ads.txt %}
