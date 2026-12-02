@@ -9,6 +9,9 @@ order: 1
 app_store_url: "https://apps.apple.com/app/id0000000000"
 play_store_url: "https://play.google.com/store/apps/details?id=com.example.placeholder"
 
+# Optional line under the store buttons, for when only one store is live:
+# store_note: The Android version is coming soon.
+
 # Optional images, stored in this folder:
 # icon: icon.png
 # og_image: share.png

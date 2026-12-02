@@ -21,7 +21,8 @@ The studio site, hosted on GitHub Pages. It is a Jekyll site with no plugins and
 2. Edit `index.md`. The settings at the top control the page:
    - `title`, `tagline`: shown on the game page and on the home page card.
    - `order`: position on the home page, lowest first.
-   - `app_store_url`, `play_store_url`: a button appears for each one that is set. With neither set, the game is shown as "Coming soon".
+   - `app_store_url`, `play_store_url`: a button appears for each one that is set. With neither set, the game is shown as "Coming soon". With only one set, it is shown as "Out now on iPhone" or "Out now on Android".
+   - `store_note`: optional line under the store buttons, for example "The Android version is coming soon."
    - `icon`, `og_image`, `screenshots`: optional image files kept in the game's folder. Without an `icon`, the studio app icon is used.
    - `features`: the short cards under "What you do". Set `features_title` to change that heading.
    - The text below the settings is the "About the game" section.

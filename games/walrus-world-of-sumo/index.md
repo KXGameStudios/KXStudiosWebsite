@@ -9,8 +9,7 @@ order: 2
 # app_store_url: ""
 # play_store_url: ""
 
-# Placeholder icon, built from the game's walrus rig art. Replace with the final icon.
-icon: icon.svg
+icon: icon.png
 
 # Screenshots go here once they are taken:
 # screenshots:

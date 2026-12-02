@@ -1,0 +1,14 @@
+{%- comment -%}
+  Release status of a game, from its store links. Pass the game's main page as `game`.
+  Both links: "Out now". One link: "Out now on iPhone" or "Out now on Android".
+  No links: "Coming soon".
+{%- endcomment -%}
+{%- if include.game.app_store_url and include.game.play_store_url -%}
+  Out now
+{%- elsif include.game.app_store_url -%}
+  Out now on iPhone
+{%- elsif include.game.play_store_url -%}
+  Out now on Android
+{%- else -%}
+  Coming soon
+{%- endif -%}
