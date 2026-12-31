@@ -18,6 +18,7 @@ play_store_url: "https://play.google.com/store/apps/details?id=com.example.place
 # screenshots:
 #   - file: screenshot-1.png
 #     alt: What the screenshot shows
+# screenshots_pdf: screenshots.pdf   # optional link under the screenshots
 
 # features_title: What you do   # heading above the feature cards
 features:

@@ -24,6 +24,7 @@ The studio site, hosted on GitHub Pages. It is a Jekyll site with no plugins and
    - `app_store_url`, `play_store_url`: a button appears for each one that is set. With neither set, the game is shown as "Coming soon". With only one set, it is shown as "Out now on iPhone" or "Out now on Android".
    - `store_note`: optional line under the store buttons, for example "The Android version is coming soon."
    - `icon`, `og_image`, `screenshots`: optional image files kept in the game's folder. Without an `icon`, the studio app icon is used.
+   - `screenshots_pdf`: optional PDF of the screenshots at full size, kept in the game's folder. A link to it appears under the screenshots.
    - `features`: the short cards under "What you do". Set `features_title` to change that heading.
    - The text below the settings is the "About the game" section.
 3. Edit `privacy.md` (see below), and in it and `support.md` change `?game=your-game` to the folder name so the contact form preselects the game.

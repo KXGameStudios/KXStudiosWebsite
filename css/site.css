@@ -149,6 +149,7 @@ a.card:hover .more { color: var(--gem-text); }
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
 }
+.screenshots-pdf { margin-top: var(--space-4); }
 
 /* Text pages */
 

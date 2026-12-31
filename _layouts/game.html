@@ -64,6 +64,9 @@ layout: default
       <img src="{{ page.url | append: shot.file | relative_url }}" alt="{{ shot.alt | escape }}" loading="lazy">
       {%- endfor %}
     </div>
+    {%- if page.screenshots_pdf %}
+    <p class="screenshots-pdf"><a href="{{ page.url | append: page.screenshots_pdf | relative_url }}">See the screenshots at full size (PDF)</a></p>
+    {%- endif %}
   </section>
   {%- endif %}
 

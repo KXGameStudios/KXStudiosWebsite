@@ -11,10 +11,22 @@ order: 4
 
 icon: icon.png
 
-# Screenshots go here once they are taken:
-# screenshots:
-#   - file: screenshot-1.png
-#     alt: What the screenshot shows
+screenshots:
+  - file: screenshot-launch.jpg
+    alt: A rocket climbing off the launch pad above green hills, with the throttle at full power
+  - file: screenshot-build.jpg
+    alt: The drawing board, with a three stage rocket on the pad and a tray of parts below it
+  - file: screenshot-plan.jpg
+    alt: The map of Earth, with a dashed red orbit being pulled outwards towards the Moon
+  - file: screenshot-land.jpg
+    alt: A lander with its engine burning just above the grey, rocky surface of the Moon
+  - file: screenshot-network.jpg
+    alt: The network map, with lines from the launch pad to High Harbour, the Moon and Mars
+  - file: screenshot-saturn.jpg
+    alt: A small probe in orbit above Saturn and its rings
+
+# The same screenshots at full size, linked under the row above.
+screenshots_pdf: pocket-moonshot-screenshots.pdf
 
 features_title: What is in the game
 features:
