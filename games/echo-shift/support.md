@@ -41,11 +41,12 @@ Settings has a left-handed layout and colours that are easier to tell apart.
 
 One star is enough to move on. A new set of levels opens when four of the five levels before it have a star.
 
-## The three worlds
+## The four worlds
 
 - **Echo Heist.** Get the loot where it needs to go. If a camera or laser catches anyone, or a robot stuns them, the loop starts again at once. That costs nothing.
 - **Echo Chef.** Cook every dish on the order and, in later kitchens, serve it to the right table. Food left too long spoils, and a table will not take a cold plate. The loop carries on, and a later echo can put it right.
 - **Echo Ball.** Each level is one play of American football. Sometimes you run the offence and sometimes the defence. A tackle ends the play, but the loop carries on.
+- **Echo Station.** Mend every fault on the board. Where there is no floor you drift in a straight line until a wall, a rail or a teammate stops you. A suit holds a few seconds of air, and a character who runs out dozes until they are back in air. The loop carries on, and a later echo can put it right.
 
 ## Common questions
 

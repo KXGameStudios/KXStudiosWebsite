@@ -40,6 +40,10 @@ features:
     text: You are every cook and waiter in the restaurant. Cook each dish and get it to the right table while it is still hot. 30 levels.
   - title: Echo Ball
     text: American football, one play at a time. You run every position, on offence in some levels and on defence in others. 30 levels.
+  - title: Echo Station
+    text: You are the whole night shift on a space station, with cracks to weld and fuses to fit. Where there is no floor you drift until something stops you, so your echoes are your brakes. 30 levels.
+  - title: Daily level
+    text: One level a day, with its board turned over as in a mirror and a goal to meet. Keep your run of days going.
   - title: Three stars a level
     text: Finish a level for the first star. Finish with fewer characters, and with time left on the clock, for the other two.
   - title: Failing costs nothing
@@ -48,6 +52,6 @@ features:
 
 Echo Shift is a puzzle game about doing a job with a team made of your own past selves. You play a 20-second loop and the game records it. On the next loop that recording plays back beside you as an echo, repeating exactly what you did, while you do something else. Add echoes until the whole plan works in one run of the clock.
 
-The game looks like a tabletop board game. Every character is a clockwork piece that hops from tile to tile, and each echo is one more piece on the board. There are 93 levels: a short tutorial, then three worlds of 30 levels each. When you solve a level you can watch the full run, with every one of your past selves at work at once.
+The game looks like a tabletop board game. Every character is a clockwork piece that hops from tile to tile, and each echo is one more piece on the board. There are 124 levels: a short tutorial, then four worlds of 30 levels each. When you solve a level you can watch the full run, with every one of your past selves at work at once.
 
 Echo Shift is in development for iPhone and Android, in English, Spanish, Portuguese and French.
