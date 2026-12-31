@@ -149,6 +149,7 @@ a.card:hover .more { color: var(--gem-text); }
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
 }
+.screenshots-wide img { height: 280px; }
 .screenshots-pdf { margin-top: var(--space-4); }
 
 /* Text pages */
@@ -224,4 +225,5 @@ a.card:hover .more { color: var(--gem-text); }
   .site-logo img { height: 32px; }
   .site-header nav { gap: var(--space-4); }
   .screenshots img { height: 320px; }
+  .screenshots-wide img { height: 140px; }
 }

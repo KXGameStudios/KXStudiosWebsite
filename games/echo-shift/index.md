@@ -11,10 +11,24 @@ order: 3
 
 icon: icon.png
 
-# Screenshots go here once they are taken:
-# screenshots:
-#   - file: screenshot-1.png
-#     alt: What the screenshot shows
+screenshots:
+  - file: screenshot-heist.jpg
+    alt: A heist in the middle of a loop, with one clockwork thief moving and four echoes of earlier loops at work around it
+  - file: screenshot-plan.jpg
+    alt: Planning the next loop in a brick vault, with three echoes already on the board and a choice of who to send next
+  - file: screenshot-kitchen.jpg
+    alt: A restaurant kitchen seen from above, with the waiter by the tables and three echoes of the cooks at work
+  - file: screenshot-football.jpg
+    alt: An American football play on a purple and green board, with one player and three echoes lined up beside their team against the other side
+  - file: screenshot-station.jpg
+    alt: A space station with a ringed planet behind it, and five astronauts at work inside and out
+  - file: screenshot-worlds.jpg
+    alt: The shelf of games, with boxes for Echo Heist, Echo Chef, Echo Ball and Echo Station
+# This game is played sideways, so its pictures are shown wide.
+screenshots_wide: true
+
+# The same screenshots at full size, linked under the row above.
+screenshots_pdf: echo-shift-screenshots.pdf
 
 features_title: What is in the game
 features:

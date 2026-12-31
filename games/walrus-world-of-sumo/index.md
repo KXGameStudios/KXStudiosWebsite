@@ -11,10 +11,22 @@ order: 2
 
 icon: icon.png
 
-# Screenshots go here once they are taken:
-# screenshots:
-#   - file: screenshot-1.png
-#     alt: What the screenshot shows
+screenshots:
+  - file: screenshot-fight.jpg
+    alt: A walrus and a polar bear meeting at the charge in a packed arena, with the stick and buttons below
+  - file: screenshot-victory.jpg
+    alt: The polar bear beside a beaten orca Yokozuna, with the crowd cheering and throwing cushions into the ring
+  - file: screenshot-tournament.jpg
+    alt: Day 12 of a tournament, with a polar bear on nine wins about to face an unbeaten walrus
+  - file: screenshot-rankings.jpg
+    alt: The top division rankings, with walruses, orcas and polar bears listed by rank and record
+  - file: screenshot-training.jpg
+    alt: A training camp, with twelve sessions shared between the drills and what they are expected to do
+  - file: screenshot-wrestler.jpg
+    alt: A walrus Yokozuna's page, with his profile, attributes and a career record of 692 wins
+
+# The same screenshots at full size, linked under the row above.
+screenshots_pdf: walrus-world-of-sumo-screenshots.pdf
 
 features_title: What is in the game
 features:

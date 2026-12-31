@@ -30,14 +30,21 @@ features:
     text: Stuck? A hint shows where one piece can go, or tells you the board needs a reset.
 
 screenshots:
-  - file: screenshot-level.png
-    alt: A level with two stone blocks and three short walls on the board, and wooden pieces waiting in the tray below.
-  - file: screenshot-daily.png
-    alt: The Daily Puzzle board, a calendar of months, dates and weekdays with today's date marked.
-  - file: screenshot-time-trial.png
-    alt: A Time Trial puzzle with one minute on the clock and a score of zero.
-  - file: screenshot-menu.png
-    alt: The main menu, with buttons for Continue, Level Select, Daily Puzzle, Time Trial and Nightmare.
+  - file: screenshot-place.jpg
+    alt: A wooden piece being carried over the board, with a green outline showing where it will drop
+  - file: screenshot-turn.jpg
+    alt: A piece picked out in yellow in the tray, ready to turn, and a pinned piece with a gold stud on the board
+  - file: screenshot-walls.jpg
+    alt: A level with short wooden walls between the squares, and a piece being fitted between them
+  - file: screenshot-daily.jpg
+    alt: The Daily Puzzle, a calendar board filled in around Thursday, December 31
+  - file: screenshot-time-trial.jpg
+    alt: A Time Trial puzzle with 45 seconds left on the clock and a score of seven
+  - file: screenshot-levels.jpg
+    alt: Level Select, with every level of the first world, Forum, ticked off and some of its bonus levels still to play
+
+# The same screenshots at full size, linked under the row above.
+screenshots_pdf: blocks-of-the-ides-screenshots.pdf
 ---
 
 Each level gives you a wooden board and a tray of pieces. Drag the pieces onto the board, turning and flipping them as you go, until every open space is filled.

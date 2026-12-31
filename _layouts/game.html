@@ -59,7 +59,7 @@ layout: default
   {%- if page.screenshots %}
   <section>
     <h2 class="h2">Screenshots</h2>
-    <div class="screenshots">
+    <div class="screenshots{% if page.screenshots_wide %} screenshots-wide{% endif %}">
       {%- for shot in page.screenshots %}
       <img src="{{ page.url | append: shot.file | relative_url }}" alt="{{ shot.alt | escape }}" loading="lazy">
       {%- endfor %}
